@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Sniff</title>
+  <link rel="icon" type="image/png" href="icons/icon32.png" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top"><div class="brand"><b>Sniff<i>.</i></b><span id="ver"></span></div></header>
+    <section class="hero">
+      <div class="dog" id="dog"></div>
+      <h1>Sniff out the fakes</h1>
+      <p>A score next to every profile picture on X: real audience, fair price, book or not.</p>
+    </section>
+    <section class="stats">
+      <div class="st"><b data-k="total">0</b><span>Accounts sniffed</span></div>
+      <div class="st sus"><b data-k="sus">0</b><span>Inflated</span></div>
+      <div class="st bot"><b data-k="bots">0</b><span>Fake</span></div>
+    </section>
+    <section class="legend" id="legend"></section>
+    <section class="opts">
+      <label class="tg"><span>Scores in the feed</span><input type="checkbox" data-s="feed"><i></i></label>
+      <label class="tg"><span>Score on profiles</span><input type="checkbox" data-s="profile"><i></i></label>
+      <label class="tg"><span>Deep sniff the profiles I open</span><input type="checkbox" data-s="autoDeep"><i></i></label>
+    </section>
+    <button class="link" id="clear">Forget everything Sniff learned</button>
+    <button class="plan" id="plan" hidden></button>
+  </main>
+  <script src="shared.js"></script>
+  <script src="syfer-pro.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
