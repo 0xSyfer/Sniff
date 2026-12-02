@@ -31,7 +31,7 @@ A score from 1 to 100 next to every profile picture on X. Click it for the audit
 
 FREE: A truth score on every profile picture · The quick audit: 6 checks · 3 deep sniffs a day.
 PRO ($6/month or $39 once): Unlimited deep sniffs · Fair price per post and Book / Don't book · The proof: farms, batches, reply rings · Suspension recheck after 21 days.
-Want every Syfer app? The Syfer Suite unlocks Aurora, Flock, Snip, Sniff and Pyre: $24/month or $199 once.
+Want every Syfer app? Fusion unlocks Aurora, Flock, Snip, Sniff and Pyre: $24/month or $199 once.
 
 PRIVATE BY DESIGN
 • Every figure traced to a check
